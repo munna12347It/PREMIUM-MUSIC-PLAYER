@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Premium Music Player</string>
+    <string name="tagline_luxury">Royal Audio &amp; HD Cinema</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_video">Video</string>
+    <string name="nav_playlist">Playlist</string>
+    <string name="nav_settings">Settings</string>
+    <string name="permission_title">Unlock Your Media Library</string>
+    <string name="permission_message">Grant media access to automatically scan MP3, AAC, WAV, FLAC, OGG, M4A, MP4, MKV, and WebM files on your device.</string>
+    <string name="permission_grant">Grant Access</string>
+    <string name="permission_pick_file">Pick File Instead</string>
+    <string name="notification_channel_name">Playback Controls</string>
+    <string name="notification_channel_desc">Controls for active music and video background playback</string>
+    <string name="empty_songs_title">No Music Found</string>
+    <string name="empty_songs_subtitle">Add audio files to your device, tap Refresh, or open a file directly.</string>
+    <string name="empty_videos_title">No Videos Found</string>
+    <string name="empty_videos_subtitle">Add MP4, MKV, or WebM videos to your device, tap Refresh, or pick a file directly.</string>
+    <string name="effect_unsupported_title">Hardware Not Supported</string>
+    <string name="effect_unsupported_body">This device audio engine does not expose this hardware effect. Use the player equalizer presets or system audio controls if available.</string>
+    <string name="screenshot_saved">Screenshot saved to Pictures/PremiumMusicPlayer</string>
+    <string name="screenshot_failed">Unable to capture video frame right now</string>
+    <string name="pip_unsupported">Picture-in-Picture requires Android 8.0 or higher</string>
+</resources>

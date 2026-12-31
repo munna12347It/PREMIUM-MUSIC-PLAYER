@@ -1,0 +1,6 @@
+{
+  "name": "Premium Music Player",
+  "description": "Luxury black, purple, and gold local music and HD video player powered by Media3 ExoPlayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
